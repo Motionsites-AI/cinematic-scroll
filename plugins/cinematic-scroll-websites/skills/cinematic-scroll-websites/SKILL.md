@@ -1,11 +1,11 @@
 ---
-name: scroll-stories
-description: Build a "scroll story" website, where scrolling plays a film or an animation that tells the story of a product, place or business. Starts from ten finished MotionSites designs and their full build prompts. Use whenever the user wants a scroll-driven, scrollytelling, cinematic or animated landing page.
+name: cinematic-scroll-websites
+description: Build a cinematic scroll website (a "scroll story"), where scrolling plays a film or an animation that tells the story of a product, place or business. Starts from ten finished MotionSites designs and their full build prompts. Use whenever the user wants a scroll-driven, scrollytelling, cinematic or animated landing page.
 ---
 
-# Scroll Stories
+# Cinematic Scroll Websites
 
-A scroll story is a landing page where scrolling is the play button: a film or a drawn scene moves as the visitor scrolls, and the words arrive at the right moments. This skill holds ten finished ones, with the exact prompt that builds each. Pick the closest one and make it the user's own.
+A cinematic scroll website is a landing page where scrolling is the play button: a film or a drawn scene moves as the visitor scrolls, and the words arrive at the right moments. This skill holds ten finished ones, with the exact prompt that builds each. Pick the closest one and make it the user's own.
 
 ## 1. Read the brief
 Settle what the business is, its name, and the one thing a visitor should do at the end. Ask only for what you can't invent. If you can't ask, choose and list your choices at the end.

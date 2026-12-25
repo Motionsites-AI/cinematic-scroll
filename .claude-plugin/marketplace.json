@@ -1,19 +1,19 @@
 {
-  "name": "scroll-stories-skill",
-  "description": "A free agent skill from MotionSites: build websites that tell a story as you scroll.",
+  "name": "cinematic-scroll-websites-skill",
+  "description": "A free agent skill from MotionSites: build cinematic websites that play as you scroll.",
   "owner": {
     "name": "MotionSites",
     "url": "https://motionsites.ai"
   },
   "plugins": [
     {
-      "name": "scroll-stories",
-      "source": "./plugins/scroll-stories",
-      "description": "Build scroll story websites, where scrolling plays a film that tells the story of a product, place or business. Starts from ten designs and their full build prompts.",
+      "name": "cinematic-scroll-websites",
+      "source": "./plugins/cinematic-scroll-websites",
+      "description": "Build cinematic scroll websites, where scrolling plays a film that tells the story of a product, place or business. Starts from ten designs and their full build prompts.",
       "author": {
         "name": "MotionSites"
       },
-      "homepage": "https://motionsites.ai/?utm_source=github&utm_medium=scroll-stories",
+      "homepage": "https://motionsites.ai/?utm_source=github&utm_medium=cinematic-scroll-websites",
       "category": "design"
     }
   ]

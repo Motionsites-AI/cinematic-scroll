@@ -96,10 +96,10 @@ The film needs a picture and video tool your agent can use, or your own clips. W
 **Claude Code**
 
 ```
-/plugin marketplace add Motionsites-AI/cinematic-scroll-websites
+/plugin marketplace add Motionsites-AI/cinematic-scroll
 /plugin install cinematic-scroll-websites@cinematic-scroll-websites-skill
 ```
-No GitHub SSH key? Use `/plugin marketplace add https://github.com/Motionsites-AI/cinematic-scroll-websites.git` instead.
+No GitHub SSH key? Use `/plugin marketplace add https://github.com/Motionsites-AI/cinematic-scroll.git` instead.
 
 **Claude.ai and Claude desktop**
 
@@ -110,7 +110,7 @@ No GitHub SSH key? Use `/plugin marketplace add https://github.com/Motionsites-A
 
 Tell it:
 
-> Clone https://github.com/Motionsites-AI/cinematic-scroll-websites, read plugins/cinematic-scroll-websites/skills/cinematic-scroll-websites/SKILL.md and follow it. Then make a cinematic scroll website for my [business].
+> Clone https://github.com/Motionsites-AI/cinematic-scroll, read plugins/cinematic-scroll-websites/skills/cinematic-scroll-websites/SKILL.md and follow it. Then make a cinematic scroll website for my [business].
 
 **By hand**
 

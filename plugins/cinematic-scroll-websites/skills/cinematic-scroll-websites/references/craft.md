@@ -27,6 +27,13 @@ A button that sends nothing must not pretend it did. Anything you invented about
 - Smaller type, text at the top or bottom, never over the subject. Tap targets 44 px.
 - No sideways scroll.
 
+## Accessibility and reduced motion
+- Treat the canvas as decoration. Keep the story's meaning, scene headings and calls to action in semantic HTML; do not make canvas-drawn words the only way to get the content.
+- Give the canvas a useful text alternative, or mark it `aria-hidden="true"` when equivalent adjacent HTML already describes the same scene. Never put focusable controls inside an `aria-hidden` subtree.
+- Respect `prefers-reduced-motion: reduce`: stop scroll-linked movement and easing, and show one representative still with the full story and actions available in the HTML. Do not require scrolling through animated scenes to reach the content.
+- Keep all controls usable by keyboard, with visible focus and meaningful labels. Check text and controls against every scene background for readable contrast.
+- Verify the reduced-motion version separately from the animated version, including at phone width.
+
 ## Before you hand over
 Serve the folder over http (the film is fetched). Then take screenshots at every scene, on a 1280 px and a 390 px wide window, and **look at them**:
 - Is there a blank, dark or half-loaded screen anywhere? Two scenes that look the same? Text over the subject or cut off?
